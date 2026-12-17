@@ -1,0 +1,11 @@
+hh_id,variable,old_value,new_value,source
+170095-039,monthly_income_kes,1910000.0,19100.0,back-check call: enumerator typed two extra zeros
+400031-051,monthly_income_kes,880000.0,8800.0,back-check call: enumerator typed two extra zeros
+090048-055,monthly_income_kes,1670000.0,16700.0,back-check call: enumerator typed two extra zeros
+070027-043,monthly_income_kes,2070000.0,20700.0,back-check call: enumerator typed two extra zeros
+250002-109,monthly_income_kes,1410000.0,14100.0,back-check call: enumerator typed two extra zeros
+080054-178,monthly_income_kes,6950000.0,69500.0,back-check call: enumerator typed two extra zeros
+150087-036,head_age,4,62,back-check visit: age confirmed with household head
+250024-060,head_age,4,37,back-check visit: age confirmed with household head
+470031-003,head_age,444,70,back-check visit: age confirmed with household head
+290014-219,head_age,999,33,back-check visit: age confirmed with household head

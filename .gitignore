@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+data/survey.duckdb
+# Contains (simulated) names, phone numbers and household GPS: never committed,
+# exactly as real confidential data would be handled. Rebuild with `make all`.
+data/clean/households_confidential.csv

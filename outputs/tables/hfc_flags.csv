@@ -1,0 +1,204 @@
+submission_key,hh_id,enumerator_id,county,check,detail,severity
+uuid:88b00219-5c78-4e21-af0c-1fb0dfd30ba4,150087-036,E10,Kitui,age_out_of_range,head_age = 4.0,action
+uuid:c1a023bd-9622-494d-84d9-4f42a3463a4b,200004-032,E13,Kirinyaga,age_out_of_range,head_age = 444.0,action
+uuid:baf7634a-cde0-482c-acbe-151e264c014b,250024-060,E17,Samburu,age_out_of_range,head_age = 4.0,action
+uuid:1b50c1a8-7e67-4609-9770-e74fb8fa6398,260051-006,E18,Trans Nzoia,age_out_of_range,head_age = 999.0,action
+uuid:fd63ccb3-cc17-4254-a6a4-1cb4a459d3d7,290014-219,E20,Nandi,age_out_of_range,head_age = 999.0,action
+uuid:992bf1e9-2c25-4bb1-b65f-ca6249a36a5e,380040-053,E26,Vihiga,age_out_of_range,head_age = 444.0,action
+uuid:ad5b0820-1667-4ad8-9b3b-c2b58e86fab8,470031-003,E32,Nairobi,age_out_of_range,head_age = 444.0,action
+uuid:b4ffd651-b5ba-410c-b794-7da07b0b0a6f,020049-028,E02,Kwale,duplicate_household,submission rank 2 of household,action
+uuid:890fc83e-391f-4b11-91c0-f1b4b08763de,020049-028,E02,Kwale,duplicate_household,submission rank 1 of household,action
+uuid:2c88d0c0-b767-469b-bc99-4798e101b02f,040119-206,E03,Tana River,duplicate_household,submission rank 2 of household,action
+uuid:cc9679ad-1db7-4a73-aeb8-9fd161f5d375,040119-206,E03,Tana River,duplicate_household,submission rank 1 of household,action
+uuid:8cbb414d-2253-4618-9adc-0070aa6947a3,110015-099,E07,Isiolo,duplicate_household,submission rank 2 of household,action
+uuid:6262fc77-1e48-4cbe-9b88-05181e2b20d4,110015-099,E07,Isiolo,duplicate_household,submission rank 1 of household,action
+uuid:b4e12683-048a-460b-93e2-41fa62c187c6,140003-051,E09,Embu,duplicate_household,submission rank 2 of household,action
+uuid:9060e118-f2f0-4050-8a64-5eabfd57f313,140003-051,E09,Embu,duplicate_household,submission rank 1 of household,action
+uuid:5a114920-2332-49bb-95d4-0911f2aaf3a2,170095-077,E12,Makueni,duplicate_household,submission rank 2 of household,action
+uuid:d5fd5664-6130-4013-8f3f-de9a23a00577,170095-077,E12,Makueni,duplicate_household,submission rank 1 of household,action
+uuid:1dd34c59-3f41-4347-9de2-fd908c9b9080,260051-150,E18,Trans Nzoia,duplicate_household,submission rank 2 of household,action
+uuid:7d545925-226f-49a5-95e1-a276ca996853,260051-150,E18,Trans Nzoia,duplicate_household,submission rank 1 of household,action
+uuid:5927644b-0e11-4df7-9454-8131223540de,280035-061,E19,Elgeyo-Marakwet,duplicate_household,submission rank 2 of household,action
+uuid:09d227d7-a0ba-48da-8130-fcea26332b2b,280035-061,E19,Elgeyo-Marakwet,duplicate_household,submission rank 1 of household,action
+uuid:57dd257e-b3e6-4a9c-a403-10eafa1b7506,350081-100,E24,Kericho,duplicate_household,submission rank 2 of household,action
+uuid:420be413-bf00-4650-af55-ebcc92f8316f,350081-100,E24,Kericho,duplicate_household,submission rank 1 of household,action
+uuid:a9511ec1-9f6a-4bba-bd8a-033b51ed6601,340108-103,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:254f42d1-6b45-4184-b2c8-a44b770f2316,340033-033,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:d6c237c5-8e6f-42ec-9d18-b2edacced7c7,340033-118,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:cd9035ec-8787-4e07-ba94-a953a9f61b5c,340033-005,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:c22202c3-639b-479b-8ff4-75942da9ced1,330049-024,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:8e600023-a74e-42b6-adbb-329294312b69,340033-048,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:7dfeb001-115b-4e6e-8956-46cf24611382,340108-169,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:0c17226d-a75b-4c6b-802a-8ec51a60467b,340033-160,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:32eba095-57e5-4314-954a-7511770c873d,340108-153,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:ec5d39b6-9a3e-4ea0-acc3-9d1b54f11350,330049-050,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:6abe6444-994f-4ad8-a854-d77da147936d,340108-069,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:ec0ed260-abf0-4c1a-aa59-f9572ef78593,330049-101,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:af33eb58-ef09-4be2-b151-e16befad5b73,340108-036,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:912ec77b-2ab6-445e-8200-15c0913865b2,330049-231,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:b68e2f86-fc67-4467-854d-bbd65dfacd2c,340033-062,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:8c291cd0-7243-4016-9af6-0e27eb11c7e2,330049-076,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:4f8a1356-dafd-4ed1-aba7-35c61ad4b134,330049-282,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:e9586b35-e9e5-4ec5-a944-58d808610c8d,340108-119,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:24ac1482-0927-4d2c-a3d8-fd04959bd43c,330049-179,E23,Narok,gps_outside_county,"GPS falls in Nairobi, 53.7 km outside Narok",action
+uuid:34b2a378-c5fa-4553-acb1-492d9567b5e0,340108-136,E23,Kajiado,gps_outside_county,"GPS falls in Nairobi, 10.5 km outside Kajiado",action
+uuid:25cf45a9-7136-4c0f-9e7f-38e35dd633af,070027-043,E05,Garissa,income_outlier,"KES 2,070,000 (|robust z| > 4)",action
+uuid:6f346d21-5bbd-4e53-8fcb-9e838f49ec84,080054-178,E06,Wajir,income_outlier,"KES 6,950,000 (|robust z| > 4)",action
+uuid:eadd73b6-c967-4447-9927-d626f5d8d19d,090048-055,E06,Mandera,income_outlier,"KES 1,670,000 (|robust z| > 4)",action
+uuid:918a249c-6784-474c-830e-b028d63b7546,170095-039,E12,Makueni,income_outlier,"KES 1,910,000 (|robust z| > 4)",action
+uuid:228e75ef-c8aa-4d3f-be86-d8043d0c93c2,250002-109,E17,Samburu,income_outlier,"KES 1,410,000 (|robust z| > 4)",action
+uuid:22c651cd-6bcd-4b0b-9a3c-c1d288ba544e,400031-051,E27,Busia,income_outlier,"KES 880,000 (|robust z| > 4)",action
+uuid:493dc50c-8d3b-4b32-8190-55d9835cbef6,050004-109,E03,Lamu,gps_near_county_boundary,"GPS falls in Garissa, 0.8 km outside Lamu",info
+uuid:4f79827b-c1ad-4a7e-901d-389122ca0c49,050004-081,E03,Lamu,gps_near_county_boundary,"GPS falls in Garissa, 0.5 km outside Lamu",info
+uuid:cb9217ec-8ea7-4a64-9d8c-251e913dfbd3,050004-009,E03,Lamu,gps_near_county_boundary,"GPS falls in no county, 0.3 km outside Lamu",info
+uuid:57153913-8967-4e7c-80a1-17eb25d0115e,050004-167,E03,Lamu,gps_near_county_boundary,"GPS falls in Garissa, 0.4 km outside Lamu",info
+uuid:f3c336f9-b5b3-4b2d-8960-1a6b822780cc,050004-038,E03,Lamu,gps_near_county_boundary,"GPS falls in no county, 0.2 km outside Lamu",info
+uuid:3bafc2fd-b3c3-4670-981c-b96e3f4300a6,210015-079,E14,Murang'a,gps_near_county_boundary,"GPS falls in Machakos, 0.1 km outside Murang'a",info
+uuid:f5055dc7-1849-4955-88a9-dd3e48fe164c,370033-038,E25,Kakamega,gps_near_county_boundary,"GPS falls in no county, 0.1 km outside Kakamega",info
+uuid:2a76e54e-ea61-4478-88e6-c10690cf8cf2,370033-139,E25,Kakamega,gps_near_county_boundary,"GPS falls in Vihiga, 0.4 km outside Kakamega",info
+uuid:7d3d8ff5-d343-4d80-9911-934ce9723336,380040-115,E26,Vihiga,gps_near_county_boundary,"GPS falls in Nandi, 0.2 km outside Vihiga",info
+uuid:4c51dd07-93e0-41ca-9056-8e304ff5464b,380040-004,E26,Vihiga,gps_near_county_boundary,"GPS falls in Nandi, 0.0 km outside Vihiga",info
+uuid:afb38672-47f8-4f80-9e73-12c979b3c313,380040-078,E26,Vihiga,gps_near_county_boundary,"GPS falls in Nandi, 0.1 km outside Vihiga",info
+uuid:7d4d2681-2b7c-412c-b9b6-e0fa516f9fee,380040-041,E26,Vihiga,gps_near_county_boundary,"GPS falls in Nandi, 0.1 km outside Vihiga",info
+uuid:5bd5173c-7178-4f33-a641-f594e64ddfa0,020023-054,E01,Kwale,straightlined_grid,all six satisfaction items identical,info
+uuid:bb5f7f30-9c80-4207-a4c8-866d8167a571,010118-078,E01,Mombasa,straightlined_grid,all six satisfaction items identical,info
+uuid:7cf627cd-a966-4e9c-8c17-72f47d61d610,010118-054,E01,Mombasa,straightlined_grid,all six satisfaction items identical,info
+uuid:0a3b03b4-d09e-4bf4-abd7-02edbe60dadf,020023-076,E01,Kwale,straightlined_grid,all six satisfaction items identical,info
+uuid:13fc0344-ffef-43a1-aa32-bf3ab1276d94,020023-021,E01,Kwale,straightlined_grid,all six satisfaction items identical,info
+uuid:c4ab70ee-804c-425e-8158-0d6e36680d14,030086-135,E02,Kilifi,straightlined_grid,all six satisfaction items identical,info
+uuid:ecb1f96e-3113-49ca-b9c9-508cfdb409ca,030086-065,E02,Kilifi,straightlined_grid,all six satisfaction items identical,info
+uuid:2381076b-fe3f-48da-ac39-9f93f2fd9d2a,020049-089,E02,Kwale,straightlined_grid,all six satisfaction items identical,info
+uuid:0714cfd7-2391-4913-a5a0-2ab373a02fd0,030006-202,E02,Kilifi,straightlined_grid,all six satisfaction items identical,info
+uuid:908120a3-f631-4d81-a725-7773c61983bb,020049-113,E02,Kwale,straightlined_grid,all six satisfaction items identical,info
+uuid:a091b2be-af77-4dc0-ad69-139cbc5684d3,040119-038,E03,Tana River,straightlined_grid,all six satisfaction items identical,info
+uuid:49d789e8-b87f-4511-ac16-4cc8e18bc596,040119-017,E03,Tana River,straightlined_grid,all six satisfaction items identical,info
+uuid:cb9217ec-8ea7-4a64-9d8c-251e913dfbd3,050004-009,E03,Lamu,straightlined_grid,all six satisfaction items identical,info
+uuid:7d19dd5e-9aa5-450d-a00f-973590e93df6,050062-067,E04,Lamu,straightlined_grid,all six satisfaction items identical,info
+uuid:2f3e7f80-defb-4202-86f9-d0e0d04811dc,090048-082,E06,Mandera,straightlined_grid,all six satisfaction items identical,info
+uuid:6f346d21-5bbd-4e53-8fcb-9e838f49ec84,080054-178,E06,Wajir,straightlined_grid,all six satisfaction items identical,info
+uuid:b92e5dd7-2bba-4ff9-979b-3f9ef763e20c,090048-122,E06,Mandera,straightlined_grid,all six satisfaction items identical,info
+uuid:9b13928c-2018-4ff8-8f27-62545f7bcfe8,110015-055,E07,Isiolo,straightlined_grid,all six satisfaction items identical,info
+uuid:7061810c-5846-4af8-b707-e790b40b58f3,110015-029,E07,Isiolo,straightlined_grid,all six satisfaction items identical,info
+uuid:19708731-b12a-4035-b95c-4471cc336769,120089-021,E08,Meru,straightlined_grid,all six satisfaction items identical,info
+uuid:8608905b-b9cd-4b5d-b208-453213c2702a,120089-052,E08,Meru,straightlined_grid,all six satisfaction items identical,info
+uuid:26645fdf-4091-4dae-9844-4bc7310d5c20,130052-041,E09,Tharaka-Nithi,straightlined_grid,all six satisfaction items identical,info
+uuid:b4e12683-048a-460b-93e2-41fa62c187c6,140003-051,E09,Embu,straightlined_grid,all six satisfaction items identical,info
+uuid:9060e118-f2f0-4050-8a64-5eabfd57f313,140003-051,E09,Embu,straightlined_grid,all six satisfaction items identical,info
+uuid:1500a0cc-05f1-47e5-9699-b81fb8fed495,140003-082,E09,Embu,straightlined_grid,all six satisfaction items identical,info
+uuid:1754af1e-f2cb-46eb-aead-ce4b0c6bae61,170030-146,E11,Makueni,straightlined_grid,all six satisfaction items identical,info
+uuid:fdcaac4e-c883-410e-b1b0-1dd10edde285,180028-047,E12,Nyandarua,straightlined_grid,all six satisfaction items identical,info
+uuid:5c274fb4-33ae-4c1c-ade8-c9dd67684f92,180088-155,E12,Nyandarua,straightlined_grid,all six satisfaction items identical,info
+uuid:f373e90e-1344-4eaf-bef0-44e8aa6a0ee2,180028-072,E12,Nyandarua,straightlined_grid,all six satisfaction items identical,info
+uuid:96a16893-cac4-4075-87e7-0888c6d60b5f,180028-030,E12,Nyandarua,straightlined_grid,all six satisfaction items identical,info
+uuid:09a6f255-8e29-4b5c-a655-4a29a704e2b2,200004-070,E13,Kirinyaga,straightlined_grid,all six satisfaction items identical,info
+uuid:6569c39c-ac4d-4c2f-bf48-36888b824dcc,200004-108,E13,Kirinyaga,straightlined_grid,all six satisfaction items identical,info
+uuid:b4f48a7e-3b4e-4cd8-a43f-16a49316260b,210015-140,E14,Murang'a,straightlined_grid,all six satisfaction items identical,info
+uuid:835d4efd-86c4-4f72-9211-6fec6fcf1554,210015-067,E14,Murang'a,straightlined_grid,all six satisfaction items identical,info
+uuid:bb5355c9-146d-43d8-bd74-df7428d00054,220042-016,E15,Kiambu,straightlined_grid,all six satisfaction items identical,info
+uuid:3835bd92-d9dc-4a0b-9956-232a2c8cdd18,230071-029,E15,Turkana,straightlined_grid,all six satisfaction items identical,info
+uuid:ec724a52-4de5-4c1e-ac67-7442aac2a772,220019-069,E15,Kiambu,straightlined_grid,all six satisfaction items identical,info
+uuid:ef0a8c90-2c7d-4f14-bc79-b1ef95d26ba9,230071-066,E15,Turkana,straightlined_grid,all six satisfaction items identical,info
+uuid:957c2f78-c8a0-445a-9aae-1c9f31d7d623,240044-014,E16,West Pokot,straightlined_grid,all six satisfaction items identical,info
+uuid:9cd98191-d625-46f5-83db-5f253153ce8c,250024-116,E17,Samburu,straightlined_grid,all six satisfaction items identical,info
+uuid:857ad7c5-00d3-4e89-ad8b-12975027b9f8,250002-077,E17,Samburu,straightlined_grid,all six satisfaction items identical,info
+uuid:4a40542e-99c3-44cf-93f8-ec718a1bcaf8,240114-045,E17,West Pokot,straightlined_grid,all six satisfaction items identical,info
+uuid:228e75ef-c8aa-4d3f-be86-d8043d0c93c2,250002-109,E17,Samburu,straightlined_grid,all six satisfaction items identical,info
+uuid:1f12e935-9eaa-4ddb-b20e-3676d2973a39,260024-053,E18,Trans Nzoia,straightlined_grid,all six satisfaction items identical,info
+uuid:acf5c286-5e2c-4174-8fc3-d07a823c293c,260051-109,E18,Trans Nzoia,straightlined_grid,all six satisfaction items identical,info
+uuid:96042670-a1ef-487b-bd12-fca2e9fe94ad,270071-195,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:0f1457b0-70d8-471a-8baf-68c687bb270e,270071-025,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:b7329ce0-a822-4166-a4a7-e960c1ac46d9,280035-004,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:8df738b2-5e2a-4027-9bdc-d3c679769cef,280108-167,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:4c9027b9-c9f9-4b86-ac40-0ca76cb7b21b,270071-089,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:31afa7f6-577b-41e8-b9a9-8c459b60ddd9,280035-074,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:5927644b-0e11-4df7-9454-8131223540de,280035-061,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:09d227d7-a0ba-48da-8130-fcea26332b2b,280035-061,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:2361a402-aeec-4e73-815f-d5f0268b5d4a,280035-042,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:1b4d1823-a42d-41ad-ac29-7dfad7c7ecd8,280108-207,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:bbf294db-5e3a-4d8f-a130-fe12cb78dd3d,280108-367,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:ec1fed15-225c-4d09-af91-f7a62716c89d,280108-127,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:791c6cff-a268-4c3b-83da-97c90c26d0ab,280035-036,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:1d737fbe-7ab2-471c-a727-134a9fc5ee52,280108-447,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:b39b389c-fb7f-481c-9f42-430bd716e9e1,270071-217,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:200f49c2-d18a-4af1-9f58-f62c7ed3c7b7,280035-068,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:879a3240-3816-4be2-9a17-ec85fe1f98e3,280035-011,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:5a5518b7-69e9-404f-a845-33cd8781e35b,280108-327,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:50826312-759a-4f74-8253-73b109ebf6d7,270071-004,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:07aedaf1-7c8c-42c1-be1f-8493ce268064,280108-287,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:ddb2bdb2-3285-43da-9df3-df06e46b3351,280035-023,E19,Elgeyo-Marakwet,straightlined_grid,all six satisfaction items identical,info
+uuid:7a1baa4e-6875-491b-9cbd-21adf7eeb385,270071-238,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:f6844f0e-1b64-48c8-b6d4-fe5bdb0b1917,270071-153,E19,Uasin Gishu,straightlined_grid,all six satisfaction items identical,info
+uuid:81bd458f-4c74-4fcc-b06a-ebb89c2d5aa4,300046-009,E20,Baringo,straightlined_grid,all six satisfaction items identical,info
+uuid:0035f0b4-776a-45b5-86c7-2059b263df78,290014-198,E20,Nandi,straightlined_grid,all six satisfaction items identical,info
+uuid:409c260c-d41a-4332-b649-e936688c5458,290075-027,E20,Nandi,straightlined_grid,all six satisfaction items identical,info
+uuid:0ed4923c-a6b7-449d-bdbc-74a1bfa55443,290075-046,E20,Nandi,straightlined_grid,all six satisfaction items identical,info
+uuid:03496389-aed8-4041-b63b-b725e8b77ad9,290075-058,E20,Nandi,straightlined_grid,all six satisfaction items identical,info
+uuid:b0d9c102-450f-4099-84c9-3e69204e3e09,310025-046,E21,Laikipia,straightlined_grid,all six satisfaction items identical,info
+uuid:318f1975-0fbb-4d4b-b4e6-bd6ef472f1fd,320047-097,E22,Nakuru,straightlined_grid,all six satisfaction items identical,info
+uuid:3a39aec8-aec3-41db-ac8e-1f94a09e7bd4,320107-221,E22,Nakuru,straightlined_grid,all six satisfaction items identical,info
+uuid:72bb657a-35f2-40fb-95d1-45dbda787bf2,340033-146,E23,Kajiado,straightlined_grid,all six satisfaction items identical,info
+uuid:42977d3a-429d-43ff-bd34-e0e0efd2db97,360013-013,E24,Bomet,straightlined_grid,all six satisfaction items identical,info
+uuid:f1d468f0-b0af-4ad6-be2b-dc6bf3ed414a,350081-032,E24,Kericho,straightlined_grid,all six satisfaction items identical,info
+uuid:dfa08448-bb1b-441e-84aa-df5b7e198988,350081-066,E24,Kericho,straightlined_grid,all six satisfaction items identical,info
+uuid:ebbe47be-4eb0-4d64-8384-36360c5ce297,360034-011,E25,Bomet,straightlined_grid,all six satisfaction items identical,info
+uuid:5ba94c33-2d7c-4296-b57a-460fb25e8e55,360034-071,E25,Bomet,straightlined_grid,all six satisfaction items identical,info
+uuid:1851584d-1372-463c-9394-8b58a0a7cc1b,370033-122,E25,Kakamega,straightlined_grid,all six satisfaction items identical,info
+uuid:763cf6ef-c2c8-4205-bb9a-7451a7218e19,390082-030,E27,Bungoma,straightlined_grid,all six satisfaction items identical,info
+uuid:d0837318-5a41-401b-83a6-5c36f51d14de,400031-132,E27,Busia,straightlined_grid,all six satisfaction items identical,info
+uuid:af0bbf12-d05b-43fd-aa1e-0f38f9153ecc,400031-118,E27,Busia,straightlined_grid,all six satisfaction items identical,info
+uuid:d05bf168-d6b8-461f-9763-f5af4a735e4f,420022-256,E28,Kisumu,straightlined_grid,all six satisfaction items identical,info
+uuid:56c9368e-73b2-4416-ad48-29cf379e797a,410065-156,E28,Siaya,straightlined_grid,all six satisfaction items identical,info
+uuid:317f98e5-bb31-4828-88f2-89414afabe1e,420022-206,E28,Kisumu,straightlined_grid,all six satisfaction items identical,info
+uuid:f14a1134-1f7d-4dba-8670-a6a4a1cc7855,410065-061,E28,Siaya,straightlined_grid,all six satisfaction items identical,info
+uuid:4d9f58a8-be99-4a75-988a-385f92e36caf,420022-131,E28,Kisumu,straightlined_grid,all six satisfaction items identical,info
+uuid:ec9b6970-e508-45ad-87ea-7958ab60a3de,430069-019,E29,Homa Bay,straightlined_grid,all six satisfaction items identical,info
+uuid:307badbd-4527-412a-90e3-08dbc61928a3,440128-033,E30,Migori,straightlined_grid,all six satisfaction items identical,info
+uuid:c218163b-1a03-4b74-bf61-6f398dbd8708,440128-140,E30,Migori,straightlined_grid,all six satisfaction items identical,info
+uuid:08a9db5c-6308-41a3-a957-ed0d1a43258f,450038-164,E30,Kisii,straightlined_grid,all six satisfaction items identical,info
+uuid:445693a0-0909-4984-8e12-5e8adad5ea37,440065-027,E30,Migori,straightlined_grid,all six satisfaction items identical,info
+uuid:d9d51360-e106-4387-a85c-3515e7caab03,450104-037,E31,Kisii,straightlined_grid,all six satisfaction items identical,info
+uuid:0356a910-edcc-4f9b-b6d5-d10029e6f40d,460049-260,E31,Nyamira,straightlined_grid,all six satisfaction items identical,info
+uuid:b89f1c3a-6a30-4bed-b47c-4e84739fe71e,460049-133,E31,Nyamira,straightlined_grid,all six satisfaction items identical,info
+uuid:0fbab00b-aa2a-4540-8baf-40505fa7e71d,460022-132,E31,Nyamira,straightlined_grid,all six satisfaction items identical,info
+uuid:dfb220a4-da43-4ed1-917f-5fd1c78bd08b,460049-196,E31,Nyamira,straightlined_grid,all six satisfaction items identical,info
+uuid:dc324f9d-c68d-4fca-b55d-8e736b388bf8,470001-188,E32,Nairobi,straightlined_grid,all six satisfaction items identical,info
+uuid:f40e64ef-383c-49fe-9252-524c771456c2,050004-095,E03,Lamu,gps_poor_accuracy,78.0 m,review
+uuid:a9511ec1-9f6a-4bba-bd8a-033b51ed6601,340108-103,E23,Kajiado,gps_poor_accuracy,446.1 m,review
+uuid:254f42d1-6b45-4184-b2c8-a44b770f2316,340033-033,E23,Kajiado,gps_poor_accuracy,695.9 m,review
+uuid:d6c237c5-8e6f-42ec-9d18-b2edacced7c7,340033-118,E23,Kajiado,gps_poor_accuracy,618.7 m,review
+uuid:cd9035ec-8787-4e07-ba94-a953a9f61b5c,340033-005,E23,Kajiado,gps_poor_accuracy,253.3 m,review
+uuid:c22202c3-639b-479b-8ff4-75942da9ced1,330049-024,E23,Narok,gps_poor_accuracy,793.4 m,review
+uuid:8e600023-a74e-42b6-adbb-329294312b69,340033-048,E23,Kajiado,gps_poor_accuracy,547.2 m,review
+uuid:7dfeb001-115b-4e6e-8956-46cf24611382,340108-169,E23,Kajiado,gps_poor_accuracy,269.7 m,review
+uuid:0c17226d-a75b-4c6b-802a-8ec51a60467b,340033-160,E23,Kajiado,gps_poor_accuracy,238.0 m,review
+uuid:32eba095-57e5-4314-954a-7511770c873d,340108-153,E23,Kajiado,gps_poor_accuracy,228.6 m,review
+uuid:ec5d39b6-9a3e-4ea0-acc3-9d1b54f11350,330049-050,E23,Narok,gps_poor_accuracy,751.6 m,review
+uuid:6abe6444-994f-4ad8-a854-d77da147936d,340108-069,E23,Kajiado,gps_poor_accuracy,383.7 m,review
+uuid:ec0ed260-abf0-4c1a-aa59-f9572ef78593,330049-101,E23,Narok,gps_poor_accuracy,308.8 m,review
+uuid:af33eb58-ef09-4be2-b151-e16befad5b73,340108-036,E23,Kajiado,gps_poor_accuracy,299.7 m,review
+uuid:912ec77b-2ab6-445e-8200-15c0913865b2,330049-231,E23,Narok,gps_poor_accuracy,680.4 m,review
+uuid:b68e2f86-fc67-4467-854d-bbd65dfacd2c,340033-062,E23,Kajiado,gps_poor_accuracy,351.8 m,review
+uuid:8c291cd0-7243-4016-9af6-0e27eb11c7e2,330049-076,E23,Narok,gps_poor_accuracy,217.5 m,review
+uuid:4f8a1356-dafd-4ed1-aba7-35c61ad4b134,330049-282,E23,Narok,gps_poor_accuracy,324.0 m,review
+uuid:e9586b35-e9e5-4ec5-a944-58d808610c8d,340108-119,E23,Kajiado,gps_poor_accuracy,303.9 m,review
+uuid:24ac1482-0927-4d2c-a3d8-fd04959bd43c,330049-179,E23,Narok,gps_poor_accuracy,683.5 m,review
+uuid:34b2a378-c5fa-4553-acb1-492d9567b5e0,340108-136,E23,Kajiado,gps_poor_accuracy,756.3 m,review
+uuid:a734504d-e5f6-4b61-8916-869988975e2a,110015-011,E07,Isiolo,too_fast,10.7 min,review
+uuid:933f3186-1a67-4f5e-9211-7633e781d5e7,100029-096,E07,Marsabit,too_fast,13.4 min,review
+uuid:d4899d4a-6974-4402-903c-bdd8c66d1acb,100072-059,E07,Marsabit,too_fast,13.5 min,review
+uuid:926f9834-1e1a-408b-9ede-20f5cb7030cf,100029-043,E07,Marsabit,too_fast,13.7 min,review
+uuid:9b13928c-2018-4ff8-8f27-62545f7bcfe8,110015-055,E07,Isiolo,too_fast,11.7 min,review
+uuid:e3c84e58-b544-44d9-ae94-ce2ee4218888,110015-091,E07,Isiolo,too_fast,13.9 min,review
+uuid:5a1f6f4b-693b-40fa-a1da-a4eacf3855d2,100072-019,E07,Marsabit,too_fast,12.8 min,review
+uuid:ca12eacd-1367-45b7-8adf-aa58c3f48d18,100029-033,E07,Marsabit,too_fast,11.4 min,review
+uuid:8dbae2e8-a606-452d-b54e-fc9bfb4d73d9,100072-069,E07,Marsabit,too_fast,10.8 min,review
+uuid:3b974a28-fb18-4e4f-8df2-592902783666,100029-001,E07,Marsabit,too_fast,8.3 min,review
+uuid:4812082f-1cfd-46a5-9d7f-ad638b57660c,100072-029,E07,Marsabit,too_fast,11.1 min,review
+uuid:803cc4d7-0b41-4f6c-8198-d73afe19ee46,100029-085,E07,Marsabit,too_fast,11.1 min,review
+uuid:8cbb414d-2253-4618-9adc-0070aa6947a3,110015-099,E07,Isiolo,too_fast,9.0 min,review
+uuid:b4701a16-3249-456d-b6a1-9523a0523d1d,100029-012,E07,Marsabit,too_fast,12.0 min,review
+uuid:6262fc77-1e48-4cbe-9b88-05181e2b20d4,110015-099,E07,Isiolo,too_fast,9.0 min,review
+uuid:b8db6c12-a499-4eda-8ad8-c1fb73162d88,100029-022,E07,Marsabit,too_fast,7.4 min,review
+uuid:7061810c-5846-4af8-b707-e790b40b58f3,110015-029,E07,Isiolo,too_fast,11.7 min,review
+uuid:1e74ce20-781b-4c2b-a81a-73d8aa57401a,110015-002,E07,Isiolo,too_fast,10.6 min,review
+uuid:17fdc241-5ba2-41f0-9556-c95105d18204,110015-064,E07,Isiolo,too_fast,10.5 min,review

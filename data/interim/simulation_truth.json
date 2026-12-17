@@ -1,0 +1,13 @@
+{
+  "true_ate_fies_score_sample_completes": -0.7438271604938271,
+  "latent_shift": -0.55,
+  "planted": {
+    "speeder_enumerator": "E07",
+    "straightliner_enumerator": "E19",
+    "gps_off_enumerator": "E23",
+    "duplicate_households": 8,
+    "income_extra_zeros": 6,
+    "age_typos": 7
+  },
+  "note": "Average of individual (Y1 - Y0) over completed interviews; used to check the ITT estimate."
+}

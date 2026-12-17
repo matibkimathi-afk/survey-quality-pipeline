@@ -1,0 +1,43 @@
+hh_id,variable,old_value,new_value,rule
+020049-028,submission,uuid:b4ffd651-b5ba-410c-b794-7da07b0b0a6f,dropped,duplicate household: kept latest submission
+170095-077,submission,uuid:5a114920-2332-49bb-95d4-0911f2aaf3a2,dropped,duplicate household: kept latest submission
+260051-150,submission,uuid:1dd34c59-3f41-4347-9de2-fd908c9b9080,dropped,duplicate household: kept latest submission
+280035-061,submission,uuid:5927644b-0e11-4df7-9454-8131223540de,dropped,duplicate household: kept latest submission
+350081-100,submission,uuid:57dd257e-b3e6-4a9c-a403-10eafa1b7506,dropped,duplicate household: kept latest submission
+140003-051,submission,uuid:b4e12683-048a-460b-93e2-41fa62c187c6,dropped,duplicate household: kept latest submission
+040119-206,submission,uuid:2c88d0c0-b767-469b-bc99-4798e101b02f,dropped,duplicate household: kept latest submission
+110015-099,submission,uuid:8cbb414d-2253-4618-9adc-0070aa6947a3,dropped,duplicate household: kept latest submission
+170095-039,monthly_income_kes,1910000.0,19100.0,back-check call: enumerator typed two extra zeros
+400031-051,monthly_income_kes,880000.0,8800.0,back-check call: enumerator typed two extra zeros
+090048-055,monthly_income_kes,1670000.0,16700.0,back-check call: enumerator typed two extra zeros
+070027-043,monthly_income_kes,2070000.0,20700.0,back-check call: enumerator typed two extra zeros
+250002-109,monthly_income_kes,1410000.0,14100.0,back-check call: enumerator typed two extra zeros
+080054-178,monthly_income_kes,6950000.0,69500.0,back-check call: enumerator typed two extra zeros
+150087-036,head_age,4.0,62.0,back-check visit: age confirmed with household head
+250024-060,head_age,4.0,37.0,back-check visit: age confirmed with household head
+470031-003,head_age,444.0,70.0,back-check visit: age confirmed with household head
+290014-219,head_age,999.0,33.0,back-check visit: age confirmed with household head
+380040-053,head_age,444.0,missing,out of range and not confirmed by back-check
+200004-032,head_age,444.0,missing,out of range and not confirmed by back-check
+260051-006,head_age,999.0,missing,out of range and not confirmed by back-check
+340108-103,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-033,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-118,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-005,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-024,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-048,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-169,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-160,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-153,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-050,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-069,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-101,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-036,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-231,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340033-062,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-076,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-282,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-119,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+330049-179,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+340108-136,gps,"-1.2864,36.8172",missing,GPS more than 2 km outside assigned county
+(all),main_income_source,147 'other' answers,147 recoded,keyword rules in clean.OTHER_RULES

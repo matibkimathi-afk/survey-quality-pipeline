@@ -1,0 +1,148 @@
+"""Stage 3: high-frequency checks (HFCs).
+
+Produces one row per issue in ``outputs/tables/hfc_flags.csv`` (the list a
+field coordinator works through each evening), plus enumerator and response
+rate summaries built from the DuckDB marts.
+"""
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+
+from . import config as C
+from . import db, geo
+
+
+def _flag(df, mask, check, detail, severity="review"):
+    out = df.loc[mask, ["submission_key", "hh_id", "enumerator_id", "county"]].copy()
+    out["check"] = check
+    out["detail"] = detail(df.loc[mask]) if callable(detail) else detail
+    out["severity"] = severity
+    return out
+
+
+def robust_z(x: pd.Series) -> pd.Series:
+    med = x.median()
+    mad = (x - med).abs().median() * 1.4826
+    return (x - med) / mad
+
+
+def run_checks(raw: pd.DataFrame, stg: pd.DataFrame) -> pd.DataFrame:
+    df = raw.rename(columns={"KEY": "submission_key"}).merge(
+        stg[["submission_key", "duration_min", "straightlined", "submission_rank"]], on="submission_key")
+    comp = df.disposition == 1
+    flags = []
+
+    # 1. Duplicates: same household submitted more than once
+    dup = df.hh_id.duplicated(keep=False)
+    flags.append(_flag(df, dup, "duplicate_household",
+                       lambda d: "submission rank " + d.submission_rank.astype(str) + " of household", "action"))
+
+    # 2. Logic: completes must have consent and the key outcome variables
+    key_vars = ["hh_size", "head_age", "monthly_income_kes"] + [f"fies_{j}" for j in range(1, 9)]
+    miss = comp & df[key_vars].isna().any(axis=1)
+    flags.append(_flag(df, miss, "missing_key_variable", "complete interview with blank key variable", "action"))
+    no_consent = comp & (df.consent != 1)
+    flags.append(_flag(df, no_consent, "consent_logic", "complete without recorded consent", "action"))
+
+    # 3. Duration
+    fast = comp & (df.duration_min < C.MIN_DURATION_MIN)
+    flags.append(_flag(df, fast, "too_fast", lambda d: d.duration_min.round(1).astype(str) + " min"))
+    slow = comp & (df.duration_min > C.MAX_DURATION_MIN)
+    flags.append(_flag(df, slow, "too_slow", lambda d: d.duration_min.round(1).astype(str) + " min"))
+
+    # 4. Straight-lining on the satisfaction grid
+    flags.append(_flag(df, comp & df.straightlined.fillna(False).astype(bool), "straightlined_grid",
+                       "all six satisfaction items identical", "info"))
+
+    # 5. GPS: poor accuracy, or the point falls outside the household's county
+    poor = df.gps_accuracy > C.GPS_MAX_ACCURACY_M
+    flags.append(_flag(df, poor, "gps_poor_accuracy", lambda d: d.gps_accuracy.astype(str) + " m"))
+    df["gps_county"] = geo.county_of_points(df)
+    df["km_outside"] = geo.km_outside_county(df)
+    outside = df.gps_county.ne(df.county) & df.gps_latitude.notna()
+    # Points just across a county line are usually boundary noise; points far
+    # away mean the GPS was captured somewhere else.
+    far = outside & (df.km_outside > 2)
+    near = outside & (df.km_outside <= 2)
+    detail = lambda d: ("GPS falls in " + d.gps_county.fillna("no county").astype(str)
+                        + ", " + d.km_outside.round(1).astype(str) + " km outside " + d.county)
+    flags.append(_flag(df, far, "gps_outside_county", detail, "action"))
+    flags.append(_flag(df, near, "gps_near_county_boundary", detail, "info"))
+
+    # 6. Ranges and outliers
+    age = pd.to_numeric(df.head_age, errors="coerce")
+    bad_age = comp & ((age < C.AGE_RANGE[0]) | (age > C.AGE_RANGE[1]))
+    flags.append(_flag(df, bad_age, "age_out_of_range",
+                       lambda d: "head_age = " + d.head_age.astype(str), "action"))
+    inc = pd.to_numeric(df.monthly_income_kes, errors="coerce")
+    z = robust_z(np.log(inc.where(inc > 0)))
+    out_inc = comp & (z.abs() > C.OUTLIER_Z)
+    flags.append(_flag(df, out_inc, "income_outlier",
+                       lambda d: "KES " + inc[d.index].map("{:,.0f}".format) + f" (|robust z| > {C.OUTLIER_Z})", "action"))
+
+    flags = pd.concat(flags, ignore_index=True)
+    return flags.sort_values(["severity", "check", "enumerator_id"]).reset_index(drop=True)
+
+
+def enumerator_alerts(enum: pd.DataFrame) -> pd.DataFrame:
+    enum = enum.copy()
+    enum["alert"] = ""
+    enum.loc[enum.share_too_fast > C.SPEEDER_SHARE_ALERT, "alert"] += "many fast interviews; "
+    enum.loc[enum.share_straightlined > C.STRAIGHTLINE_SHARE_ALERT, "alert"] += "straight-lining; "
+    enum.loc[enum.share_poor_gps > 0.2, "alert"] += "poor or misplaced GPS; "
+    enum["alert"] = enum.alert.str.rstrip("; ")
+    return enum
+
+
+def write_report(flags, enum, rr, progress, path):
+    by_check = flags.groupby(["check", "severity"]).size().rename("issues").reset_index()
+    alerts = enum[enum.alert != ""]
+    overall = rr[rr.county == "ALL COUNTIES"].iloc[0]
+    low = rr[(rr.county != "ALL COUNTIES")].nsmallest(5, "rr1")
+    lines = [
+        "# High-frequency check report",
+        "",
+        "_Generated by `python -m sqp.pipeline`. Simulated data._",
+        "",
+        f"**Fieldwork:** {int(progress.submissions.sum()):,} unique households visited over "
+        f"{len(progress)} days; {int(overall.completes):,} completed interviews.",
+        "",
+        f"**Response rates (AAPOR, all counties):** RR1 = {overall.rr1:.1%}, RR2 = {overall.rr2:.1%}, "
+        f"refusal rate = {overall.ref1:.1%}, contact rate = {overall.con1:.1%}.",
+        "",
+        "## Issues by check",
+        "",
+        by_check.to_markdown(index=False),
+        "",
+        "`action` = must be resolved with the field team before the data are used; "
+        "`review` = check with the enumerator; `info` = monitor the pattern.",
+        "",
+        "## Enumerators needing follow-up",
+        "",
+        alerts[["enumerator_id", "completes", "median_duration_min", "share_too_fast",
+                "share_straightlined", "share_poor_gps", "alert"]].to_markdown(index=False)
+        if len(alerts) else "None.",
+        "",
+        "## Lowest response rates",
+        "",
+        low[["county", "completes", "refusals", "non_contacts", "rr1"]].to_markdown(index=False),
+        "",
+    ]
+    path.write_text("\n".join(lines))
+
+
+def run(con=None) -> dict:
+    C.ensure_dirs()
+    con = con or db.build()
+    raw = pd.read_csv(C.RAW / "survey_export.csv", dtype={"ea_id": str, "hh_id": str})
+    stg = db.table(con, "stg_submissions")
+    flags = run_checks(raw, stg)
+    enum = enumerator_alerts(db.table(con, "mart_enumerator_summary"))
+    rr = db.table(con, "mart_response_rates")
+    progress = db.table(con, "mart_daily_progress")
+    flags.to_csv(C.TABLES / "hfc_flags.csv", index=False)
+    enum.to_csv(C.TABLES / "hfc_enumerator_summary.csv", index=False)
+    rr.to_csv(C.TABLES / "response_rates.csv", index=False)
+    write_report(flags, enum, rr, progress, C.DOCS / "hfc_report.md")
+    return {"flags": flags, "enumerators": enum, "response_rates": rr}
